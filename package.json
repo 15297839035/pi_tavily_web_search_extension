@@ -1,0 +1,23 @@
+{
+  "name": "pi-tavily-web-search-extension",
+  "version": "1.0.0",
+  "description": "A pi coding agent extension that adds web search capability using the Tavily API.",
+  "main": "tavily-web-search.ts",
+  "scripts": {
+    "test": "echo \"No tests specified yet.\""
+  },
+  "keywords": [
+    "pi",
+    "coding-agent",
+    "extension",
+    "tavily",
+    "web-search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "latest",
+    "@sinclair/typebox": "^0.34.0",
+    "@tavily/core": "^0.3.0"
+  }
+}
